@@ -3,16 +3,20 @@
 
 <img width="96" height="256" alt="image" src="https://github.com/user-attachments/assets/3535b952-f31e-411c-8042-151209046c1e" />
 
-Pixel Art: shooting, climbing, walking, duck, jump, die
+Pixel Art animations are: shooting, climbing, walking, duck, jump, die
 
-> There was no Jam in 2019
+> There was no Jam in 2019 - side quest to get jam for the passengers in 1st class car 2019 
 
-> Uncooperative
+> Uncooperative - if you kill all of the guards in a gun fight, then you will be prompted to switch sides to take out the robbers
 
 Train:
-- Engine
-- 1st Class (has no jam, the passengers request jam) <- steal watches and things from the passengers
-- 3rd Class
+- Engine - engineer, guard
+- 1st Class (has no jam, the passengers request jam) - passengers and go <- steal watches and things from the passengers
 - Dining car
-- Box car <-  cash
-- Caboose
+- 3rd Class
+- Box car - guards <-  cash, crate of jam
+- Caboose - guards
+ 
+Plan:
+You are in a gang who plan to rob the train.  Your mission is to get the payroll money from the box car, and fill sacks with all of the passenger's valuables.  Kill or disable the guards.  Escape on the engine.
+

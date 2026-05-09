@@ -2,7 +2,7 @@
 # Setting: wild west 1880 gunfight on a moving train
 
 - [Music and Sound Effects](https://github.com/hardhat/trainrobbers/wiki/Music-and-sound-effects)
-- [Art](
+- [Art](https://github.com/hardhat/trainrobbers/wiki/Art-assets)
 
 <img width="96" height="256" alt="image" src="https://github.com/user-attachments/assets/3535b952-f31e-411c-8042-151209046c1e" />
 

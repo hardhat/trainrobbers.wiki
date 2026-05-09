@@ -1,8 +1,10 @@
-- guard, robbers: animations = walk, shoot, climb, jump, duck, die
+Fiver: - guard, robbers: animations = walk, shoot, climb, jump, duck, die
 
-- passengers
 
-- train cars
+Josh: - passengers
 
-- parallax background
+Sakib: - train cars
 
+Josh: - parallax background
+
+???: safe, and exploding money bag

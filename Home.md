@@ -1,6 +1,10 @@
 
 # Setting: wild west 1880 gunfight on a moving train
 
+<img width="960" height="721" alt="image" src="https://github.com/user-attachments/assets/9ec9ff52-4dcf-4363-ab4a-b33b540f2d95" />
+
+Inspired by the 1903 movie "The Great Train Robbery"
+
 - [Music and Sound Effects](https://github.com/hardhat/trainrobbers/wiki/Music-and-sound-effects)
 - [Art](https://github.com/hardhat/trainrobbers/wiki/Art-assets)
 
@@ -11,6 +15,8 @@ Pixel Art animations are: shooting, climbing, walking, duck, jump, die
 > There was no Jam in 2019 - side quest to get jam for the passengers in 1st class car 2019 
 
 > Uncooperative - if you kill all of the guards in a gun fight, then you will be prompted to switch sides to take out the robbers
+
+
 
 Train:
 - Engine - engineer, guard
